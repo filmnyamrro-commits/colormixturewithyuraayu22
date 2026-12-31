@@ -1,0 +1,6 @@
+{
+  "name": "Color Mixing Adventure!",
+  "description": "A cheerful, interactive color mixing game for children aged 4 to 6 with 20 playful questions, colorful paint splashes, happy sounds, and personalized rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
